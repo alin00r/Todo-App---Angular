@@ -1,0 +1,44 @@
+.header-wrap {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-wrap h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+}
+
+.header-wrap span {
+  border-radius: 9999px;
+  background: #d1fae5;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #047857;
+}
+
+.todo-nav {
+  margin: 0.75rem 0 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.todo-nav a {
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  color: #334155;
+  text-decoration: none;
+  font-size: 0.86rem;
+}
+
+.todo-nav a.active {
+  border-color: #0f766e;
+  background-color: #0f766e;
+  color: #ffffff;
+}

@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "title": "go production bestwayrentcar project",
+      "description": "wee need our money dear",
+      "done": true,
+      "date": "2026-04-18T08:40:07.074Z",
+      "id": "u92E_UEoA1Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,38 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  padding: 0.75rem 1rem;
+}
+
+.todo-item label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.todo-item input[type='checkbox'] {
+  accent-color: #059669;
+}
+
+.todo-item span {
+  font-size: 0.875rem;
+  color: #1e293b;
+}
+
+.todo-item span.done {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+.todo-item button {
+  border: 0;
+  background: transparent;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #e11d48;
+  cursor: pointer;
+}

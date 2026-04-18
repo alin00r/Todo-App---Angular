@@ -1,0 +1,16 @@
+@import 'ngx-toastr/toastr';
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Sora', 'Segoe UI', sans-serif;
+  background: #f0fdf4;
+}
+
+* {
+  box-sizing: border-box;
+}

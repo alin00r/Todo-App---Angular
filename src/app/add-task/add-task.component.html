@@ -1,0 +1,26 @@
+<section class="add-task-wrap">
+  <h2>Add New Task</h2>
+
+  <form class="todo-input-row" [formGroup]="taskForm" (ngSubmit)="addTask()">
+    <input type="text" placeholder="Task title" formControlName="title" aria-label="Task title" />
+    <input
+      type="text"
+      placeholder="Task description"
+      formControlName="description"
+      aria-label="Task description"
+    />
+    <button type="submit" [disabled]="taskForm.invalid">Add</button>
+  </form>
+
+  @if (taskForm.get('title')?.invalid && taskForm.get('title')?.touched) {
+    <p class="validation-error">
+      @if (taskForm.get('title')?.hasError('required')) {
+        Task title is required.
+      } @else if (taskForm.get('title')?.hasError('minlength')) {
+        Task title must be at least 10 characters.
+      } @else if (taskForm.get('title')?.hasError('maxlength')) {
+        Task title cannot exceed 100 characters.
+      }
+    </p>
+  }
+</section>

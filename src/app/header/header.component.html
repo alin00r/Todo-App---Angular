@@ -1,0 +1,12 @@
+<div class="header-wrap">
+  <h1>My Todo List</h1>
+  <span>Premium</span>
+</div>
+
+<nav class="todo-nav" aria-label="Task pages">
+  <a routerLink="/tasks" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+    >All Tasks</a
+  >
+  <a routerLink="/completed" routerLinkActive="active">Completed</a>
+  <a routerLink="/add-task" routerLinkActive="active">Add New Task</a>
+</nav>

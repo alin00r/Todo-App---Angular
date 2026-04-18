@@ -1,0 +1,9 @@
+<li class="todo-item">
+  <label>
+    <input type="checkbox" [checked]="task.done" (change)="onDoneChange($event)" />
+    <span [class.done]="task.done">{{ task.title }}</span>
+  </label>
+  <p>{{ task.description }}</p>
+  <small>{{ task.date | date: 'mediumDate' }}</small>
+  <button type="button" (click)="onDelete()">Delete</button>
+</li>

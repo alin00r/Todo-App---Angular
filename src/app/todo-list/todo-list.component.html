@@ -1,0 +1,35 @@
+<div class="todo-list-wrap">
+  <div class="todo-input-row">
+    <input
+      type="text"
+      [placeholder]="completedOnly ? 'Search completed tasks' : 'Search active tasks'"
+      [formControl]="searchControl"
+      aria-label="Search tasks"
+    />
+  </div>
+
+  <p>{{ completionRate | percent: '1.0-0' }} complete ({{ completedCount }}/{{ tasks.length }})</p>
+
+  @if (tasks.length === 0) {
+    <p>{{ completedOnly ? 'No completed tasks yet.' : 'No active tasks right now.' }}</p>
+  } @else if (filteredTasks.length === 0) {
+    <p>
+      {{
+        completedOnly
+          ? 'No completed tasks match your search.'
+          : 'No active tasks match your search.'
+      }}
+    </p>
+  } @else {
+    <ul>
+      @for (task of filteredTasks; track task.id) {
+        <app-todo-item
+          [task]="task"
+          (deleteTask)="deleteTask(task.id)"
+          (toggleTaskDone)="completeTask(task.id, $event)"
+        >
+        </app-todo-item>
+      }
+    </ul>
+  }
+</div>
